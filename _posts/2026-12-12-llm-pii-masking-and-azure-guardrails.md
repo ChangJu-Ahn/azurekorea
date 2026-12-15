@@ -5,6 +5,7 @@ author: changjuahn
 tag: [Azure AI Language, PII, Microsoft Foundry, Azure AI Content Safety, AI Agent]
 category: [Solution]
 image: assets/images/thumnails/changjuahn_261212_pii_masking_thumbnail.png
+featured: true
 ---
 
 계약서를 읽고 답하는 법무 에이전트를 준비하고 있었습니다. 직원이 “이 공급사와의 지급 조건이 어떻게 되나요?”라고 물으면 에이전트가 계약서를 찾아 읽고 답하는 구조입니다.

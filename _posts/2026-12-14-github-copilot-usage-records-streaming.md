@@ -5,6 +5,7 @@ author: changjuahn
 tag: [GitHub Copilot, Usage Records, Audit Log Streaming, Azure Blob Storage, Public Preview]
 category: [Update]
 image: assets/images/thumnails/changjuahn_261214_copilot_usage_records_thumbnail.png
+featured: true
 ---
 
 고객과 Copilot 에이전트 도입을 이야기하면 보안·감사 담당자에게서 꼭 나오는 질문이 있습니다.
